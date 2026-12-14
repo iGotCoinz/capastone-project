@@ -1,8 +1,7 @@
 ## 🌐 Capastone Project
 
 ### 📖 Project Description
-This project is a [brief summary of what your website does—e.g., a personal portfolio, interactive web app, or informational site].  
-It demonstrates key web development skills including HTML, CSS, and JavaScript, along with proper GitHub repository organization and deployment using **GitHub Pages**.
+I created a website to help athletes manage and maintain their payments coming through their brand deals and sponsorships , also known as their NIL(Name, Image, and Likeness).
 
 ---
 
